@@ -1,0 +1,77 @@
+/* Rotating Text Animation for Hero */
+.rotating-text {
+    display: inline-block;
+    position: relative;
+    height: 1.25em; /* Ajuste fino para caber a fonte sem cortar a descida das letras como p, g */
+    vertical-align: bottom; 
+    color: var(--secondary); /* Highlight color */
+    text-align: left;
+    line-height: 1.25;
+    min-width: 4.5em; /* Largura suficiente para "qualidade." */
+}
+
+.rotating-text .word {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(100%);
+    /* As animações originais foram desativadas pois estamos usando JS */
+    /* animation-duration: 4s; */
+}
+
+.rotating-text .word.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Primeira palavra já visível no carregamento, sem esperar JS */
+.rotating-text .word.active:first-of-type {
+    opacity: 1;
+    transform: translateY(0);
+    transition: none;
+}
+
+.rotating-text .word.out {
+    opacity: 0;
+    transform: translateY(-100%);
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.rotating-text .word.next {
+    opacity: 0;
+    transform: translateY(100%);
+    transition: none; /* Instant reset to bottom */
+}
+/* Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transition: all var(--transition-slow);
+}
+
+.reveal-up {
+    transform: translateY(50px);
+}
+
+.reveal-left {
+    transform: translateX(-50px);
+}
+
+.reveal-right {
+    transform: translateX(50px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Stagger delays for children */
+.reveal-stagger > *:nth-child(1) { transition-delay: 0.1s; }
+.reveal-stagger > *:nth-child(2) { transition-delay: 0.2s; }
+.reveal-stagger > *:nth-child(3) { transition-delay: 0.3s; }
+.reveal-stagger > *:nth-child(4) { transition-delay: 0.4s; }
+.reveal-stagger > *:nth-child(5) { transition-delay: 0.5s; }
+.reveal-stagger > *:nth-child(6) { transition-delay: 0.6s; }

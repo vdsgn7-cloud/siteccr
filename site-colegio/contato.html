@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Colégio Cristo Rei - Tradição e Inovação na Educação.">
+    <title>Colégio Cristo Rei</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="ph ph-graduation-cap logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-title">Colégio</span>
+                    <span class="logo-subtitle">Cristo Rei</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="segmentos.html" class="nav-link">Segmentos</a></li>
+                    <li><a href="ambientes.html" class="nav-link">Ambientes</a></li>
+                    <li><a href="contato.html" class="nav-link active">Contato</a></li>
+                </ul>
+                <a href="#matriculas" class="btn btn-primary nav-cta">Matrículas Abertas</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" style="background: var(--primary); color: white; padding: 6rem 0 3rem; text-align: center;">
+            <div class="container">
+                <h1 style="font-size: 3rem; margin-bottom: 1rem; color: white;">Fale Conosco</h1>
+                <p style="font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto;">Estamos à disposição para tirar suas dúvidas e receber sua visita.</p>
+            </div>
+        </section>
+
+        <!-- Contato / Matrículas -->
+        <section id="contato" class="contato section-padding bg-alt">
+            <div class="container">
+                <div class="contato-wrapper">
+                    <div class="contato-info">
+                        <h2 class="section-title">Venha nos conhecer!</h2>
+                        <p class="section-text">Agende uma visita e descubra por que o Colégio Cristo Rei é a escolha certa para o futuro do seu filho.</p>
+                        
+                        <div class="info-item">
+                            <i class="ph-fill ph-map-pin"></i>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Rua Exemplo, 123 - Centro, Cidade - UF</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph-fill ph-phone"></i>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(00) 1234-5678 / (00) 91234-5678</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph-fill ph-envelope-simple"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>contato@colegiocristorei.com.br</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-form-container">
+                        <form class="contato-form">
+                            <h3>Agendar Visita / Contato</h3>
+                            <div class="form-group">
+                                <label for="nome">Nome do Responsável</label>
+                                <input type="text" id="nome" placeholder="Seu nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone/WhatsApp</label>
+                                <input type="tel" id="telefone" placeholder="(  ) _____-____" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="segmento_interesse">Segmento de Interesse</label>
+                                <select id="segmento_interesse">
+                                    <option value="">Selecione...</option>
+                                    <option value="infantil">Educação Infantil</option>
+                                    <option value="fund1">Ensino Fundamental I</option>
+                                    <option value="fund2">Ensino Fundamental II</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="ph ph-graduation-cap logo-icon" style="color:var(--secondary)"></i>
+                    <div class="logo-text">
+                        <span class="logo-title" style="color:var(--text-white)">Colégio</span>
+                        <span class="logo-subtitle" style="color:var(--secondary-light)">Cristo Rei</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Tradição e inovação formando líderes sustentáveis e cidadãos para o mundo.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="segmentos.html">Segmentos</a></li>
+                    <li><a href="ambientes.html">Ambientes</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Portais</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Portal do Aluno</a></li>
+                    <li><a href="#">Portal do Professor</a></li>
+                    <li><a href="#">Área Financeira</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Colégio Cristo Rei. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

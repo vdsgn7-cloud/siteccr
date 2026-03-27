@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Colégio Cristo Rei - Tradição e Inovação na Educação.">
+    <title>Colégio Cristo Rei</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/radar.css">
+    <link rel="stylesheet" href="css/hover-button.css">
+    <link rel="stylesheet" href="css/values-columns.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="ph ph-graduation-cap logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-title">Colégio</span>
+                    <span class="logo-subtitle">Cristo Rei</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="segmentos.html" class="nav-link">Segmentos</a></li>
+                    <li><a href="ambientes.html" class="nav-link">Ambientes</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+                <a href="#matriculas" class="btn btn-primary nav-cta">Matrículas Abertas</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+                <div class="hero-shapes">
+                    <div class="hero-shape shape-1"></div>
+                    <div class="hero-shape shape-2"></div>
+                </div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Educação de Excelência</span>
+                    <h1 class="hero-title">
+                        Prazer em educar com 
+                        <span class="rotating-text">
+                            <span class="word placeholder" aria-hidden="true" style="position: relative; opacity: 0; pointer-events: none;">qualidade.</span>
+                            <span class="word active">qualidade.</span>
+                            <span class="word">carinho.</span>
+                            <span class="word">amor.</span>
+                            <span class="word">cuidado.</span>
+                        </span>
+                    </h1>
+                    <p class="hero-description" style="margin-top: 2rem;">
+                        Tradição, acolhimento e inovação se unem para formar cidadãos críticos e preparados para os desafios do mundo.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="sobre.html" class="btn-interactive btn-interactive--gold">
+                            <span class="btn-text">Conheça o Colégio</span>
+                            <span class="btn-text-hover">Conheça o Colégio <i class="ph ph-arrow-right"></i></span>
+                            <span class="btn-circle"></span>
+                        </a>
+                        <a href="contato.html" class="btn-interactive btn-interactive--outline-light">
+                            <span class="btn-text">Agendar Visita</span>
+                            <span class="btn-text-hover">Agendar Visita <i class="ph ph-arrow-right"></i></span>
+                            <span class="btn-circle"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Radar Effect Section -->
+        <section class="radar-section">
+            <div class="container">
+                <div class="section-header center reveal reveal-up">
+                    <span class="section-badge" style="color: var(--secondary);">Nossos Diferenciais</span>
+                    <h2 class="section-title">O que nos torna especiais</h2>
+                    <p class="section-subtitle">Uma educação completa que forma cidadãos para o mundo.</p>
+                </div>
+            </div>
+
+            <div class="radar-wrapper">
+                <!-- Row 1 -->
+                <div class="radar-icons-row row-wide">
+                    <div class="radar-icon-item" data-summary="Corpo docente altamente qualificado e metodologias que transformam conhecimento em sabedoria.">
+                        <div class="radar-icon-box"><i class="ph ph-chalkboard-teacher"></i></div>
+                        <span class="radar-icon-label">Ensino de Qualidade</span>
+                    </div>
+                    <div class="radar-icon-item" data-summary="Uma base ética e espiritual que guia nossas ações e forma o caráter dos alunos.">
+                        <div class="radar-icon-box"><i class="ph ph-cross"></i></div>
+                        <span class="radar-icon-label">Valores Cristãos</span>
+                    </div>
+                    <div class="radar-icon-item" data-summary="Desenvolvemos habilidades socioemocionais para preparar cidadãos conscientes e preparados para a vida.">
+                        <div class="radar-icon-box"><i class="ph ph-users-three"></i></div>
+                        <span class="radar-icon-label">Formação Humana</span>
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="radar-icons-row row-narrow" style="margin-top: 2rem;">
+                    <div class="radar-icon-item" data-summary="Um ambiente seguro e carinhoso onde cada aluno é visto e valorizado de forma única.">
+                        <div class="radar-icon-box"><i class="ph ph-heart"></i></div>
+                        <span class="radar-icon-label">Acolhimento</span>
+                    </div>
+                    <div class="radar-icon-item" data-summary="Mais de 30 anos de história e compromisso com a educação de excelência em nossa região.">
+                        <div class="radar-icon-box"><i class="ph ph-trophy"></i></div>
+                        <span class="radar-icon-label">Tradição</span>
+                    </div>
+                </div>
+                <!-- Row 3 -->
+                <div class="radar-icons-row row-wide" style="margin-top: 2rem;">
+                    <div class="radar-icon-item" data-summary="Ferramentas digitais e laboratórios modernos para um aprendizado imersivo e conectado com o futuro.">
+                        <div class="radar-icon-box"><i class="ph ph-lightbulb"></i></div>
+                        <span class="radar-icon-label">Inovação</span>
+                    </div>
+                    <div class="radar-icon-item" data-summary="Conteúdo pedagógico de ponta, atualizado com as melhores práticas educacionais do país.">
+                        <div class="radar-icon-box"><i class="ph ph-book-open-text"></i></div>
+                        <span class="radar-icon-label">Material Didático</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Popover -->
+                <div class="radar-popover" id="radar-popover">
+                    <button class="radar-popover-close" id="radar-popover-close">
+                        <i class="ph ph-x"></i>
+                    </button>
+                    <div class="radar-popover-content">
+                        <h4 id="radar-popover-title">Título</h4>
+                        <p id="radar-popover-text">Resumo aqui...</p>
+                    </div>
+                </div>
+
+                <!-- Concentric circles -->
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+                <div class="radar-circle"></div>
+
+                <!-- Sweep line -->
+                <div class="radar-sweep">
+                    <div class="radar-sweep-line"></div>
+                </div>
+
+                <!-- Bottom line -->
+                <div class="radar-bottom-line"></div>
+            </div>
+        </section>
+
+        <!-- Nossos Valores — Scrolling Columns -->
+        <section class="values-section">
+            <div class="container">
+                <div class="section-header center reveal reveal-up">
+                    <span class="section-badge" style="color: var(--secondary);">O que nos guia</span>
+                    <h2 class="section-title">Nossos Valores</h2>
+                    <p class="section-subtitle">Princípios que orientam cada etapa da formação dos nossos alunos.</p>
+                </div>
+            </div>
+
+            <div class="values-columns">
+                <!-- Column 1 -->
+                <div class="values-column values-col-1">
+                    <div class="values-scroll" style="--scroll-duration: 22s;">
+                        <!-- Set 1 -->
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-cross"></i></div>
+                            <h3>Fé</h3>
+                            <p>A espiritualidade como alicerce, nutrindo a alma e guiando nossas ações com propósito e esperança.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-heart"></i></div>
+                            <h3>Amor ao Próximo</h3>
+                            <p>Cultivar a empatia e a solidariedade, ensinando que cuidar do outro é a base de uma sociedade mais justa.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-scales"></i></div>
+                            <h3>Ética</h3>
+                            <p>Formar cidadãos íntegros que agem com honestidade, transparência e responsabilidade em todas as situações.</p>
+                        </div>
+                        <!-- Set 2 (duplicate for seamless loop) -->
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-cross"></i></div>
+                            <h3>Fé</h3>
+                            <p>A espiritualidade como alicerce, nutrindo a alma e guiando nossas ações com propósito e esperança.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-heart"></i></div>
+                            <h3>Amor ao Próximo</h3>
+                            <p>Cultivar a empatia e a solidariedade, ensinando que cuidar do outro é a base de uma sociedade mais justa.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-scales"></i></div>
+                            <h3>Ética</h3>
+                            <p>Formar cidadãos íntegros que agem com honestidade, transparência e responsabilidade em todas as situações.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="values-column values-col-2">
+                    <div class="values-scroll" style="--scroll-duration: 26s;">
+                        <!-- Set 1 -->
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-handshake"></i></div>
+                            <h3>Respeito</h3>
+                            <p>Valorizar a diversidade e as diferenças, promovendo um ambiente de convivência harmoniosa e inclusiva.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-trophy"></i></div>
+                            <h3>Excelência</h3>
+                            <p>Buscar sempre o melhor, incentivando a superação pessoal e o compromisso com a qualidade na educação.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-hands-praying"></i></div>
+                            <h3>Gratidão</h3>
+                            <p>Reconhecer e valorizar cada oportunidade, cultivando um olhar agradecido diante das conquistas e aprendizados.</p>
+                        </div>
+                        <!-- Set 2 (duplicate for seamless loop) -->
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-handshake"></i></div>
+                            <h3>Respeito</h3>
+                            <p>Valorizar a diversidade e as diferenças, promovendo um ambiente de convivência harmoniosa e inclusiva.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-trophy"></i></div>
+                            <h3>Excelência</h3>
+                            <p>Buscar sempre o melhor, incentivando a superação pessoal e o compromisso com a qualidade na educação.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-hands-praying"></i></div>
+                            <h3>Gratidão</h3>
+                            <p>Reconhecer e valorizar cada oportunidade, cultivando um olhar agradecido diante das conquistas e aprendizados.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="values-column values-col-3">
+                    <div class="values-scroll" style="--scroll-duration: 18s;">
+                        <!-- Set 1 -->
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-users-three"></i></div>
+                            <h3>Família</h3>
+                            <p>A parceria entre escola e família como pilar fundamental para o desenvolvimento integral do aluno.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-lightbulb"></i></div>
+                            <h3>Inovação</h3>
+                            <p>Abraçar novas metodologias e tecnologias para preparar nossos alunos para os desafios do futuro.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-shield-check"></i></div>
+                            <h3>Responsabilidade</h3>
+                            <p>Formar jovens conscientes do seu papel no mundo, comprometidos com o bem comum e a transformação social.</p>
+                        </div>
+                        <!-- Set 2 (duplicate for seamless loop) -->
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-users-three"></i></div>
+                            <h3>Família</h3>
+                            <p>A parceria entre escola e família como pilar fundamental para o desenvolvimento integral do aluno.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon value-card-icon--gold"><i class="ph ph-lightbulb"></i></div>
+                            <h3>Inovação</h3>
+                            <p>Abraçar novas metodologias e tecnologias para preparar nossos alunos para os desafios do futuro.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-card-icon"><i class="ph ph-shield-check"></i></div>
+                            <h3>Responsabilidade</h3>
+                            <p>Formar jovens conscientes do seu papel no mundo, comprometidos com o bem comum e a transformação social.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro / Highlights Section -->
+        <section class="intro-highlights section-padding">
+            <div class="container">
+                <div class="section-header center reveal reveal-up">
+                    <h2 class="section-title" style="font-size: 2rem;">Nosso colégio: lugar de convivência, <br>experiência e emoção.</h2>
+                    <div class="divider" style="width: 50px; height: 3px; background-color: var(--secondary); margin: 1rem auto;"></div>
+                    <p class="section-subtitle" style="max-width: 800px; margin: 0 auto;">Há mais de 30 anos, o Colégio Cristo Rei vem trabalhando em prol da educação do município de Pindoretama e incentivando alunos a moldarem seus próprios futuros.</p>
+                </div>
+                
+                <div class="highlights-grid reveal reveal-up reveal-stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <!-- Edu Infantil -->
+                    <div class="highlight-card" style="text-align: center; padding: 2rem; background: var(--bg-white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                        <i class="ph ph-baby" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-dark);">Educação Infantil</h3>
+                        <a href="segmentos.html" class="btn btn-outline" style="width: 100%;">Saiba Mais</a>
+                    </div>
+                    <!-- Fund I -->
+                    <div class="highlight-card" style="text-align: center; padding: 2rem; background: var(--bg-white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                        <i class="ph ph-backpack" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-dark);">Fundamental Anos Iniciais</h3>
+                        <a href="segmentos.html" class="btn btn-outline" style="width: 100%;">Saiba Mais</a>
+                    </div>
+                    <!-- Fund II -->
+                    <div class="highlight-card" style="text-align: center; padding: 2rem; background: var(--bg-white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                        <i class="ph ph-books" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-dark);">Fundamental Anos Finais</h3>
+                        <a href="segmentos.html" class="btn btn-outline" style="width: 100%;">Saiba Mais</a>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="sobre.html" class="btn btn-primary btn-large">Conheça nossa história <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="ph ph-graduation-cap logo-icon" style="color:var(--secondary)"></i>
+                    <div class="logo-text">
+                        <span class="logo-title" style="color:var(--text-white)">Colégio</span>
+                        <span class="logo-subtitle" style="color:var(--secondary-light)">Cristo Rei</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Tradição e inovação formando líderes sustentáveis e cidadãos para o mundo.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="segmentos.html">Segmentos</a></li>
+                    <li><a href="ambientes.html">Ambientes</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">Portais</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Portal do Aluno</a></li>
+                    <li><a href="#">Portal do Professor</a></li>
+                    <li><a href="#">Área Financeira</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Colégio Cristo Rei. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

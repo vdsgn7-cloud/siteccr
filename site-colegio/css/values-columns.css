@@ -1,0 +1,134 @@
+/* ===== Nossos Valores — Scrolling Columns ===== */
+
+.values-section {
+    padding: var(--space-xl) 0;
+    background: var(--bg-main);
+    overflow: hidden;
+    position: relative;
+}
+
+.values-section .section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Columns wrapper */
+.values-columns {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    max-height: 680px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+}
+
+.values-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Scroll animation */
+.values-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: scrollValues var(--scroll-duration, 20s) linear infinite;
+}
+
+@keyframes scrollValues {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+/* Value card */
+.value-card {
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    max-width: 320px;
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.value-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--primary), var(--secondary));
+    border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.value-card:hover::before {
+    opacity: 1;
+}
+
+.value-card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: var(--text-white);
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+}
+
+.value-card-icon--gold {
+    background: linear-gradient(135deg, var(--secondary-dark), var(--secondary));
+    color: var(--primary-dark);
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+}
+
+.value-card h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+
+.value-card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Responsive */
+.values-col-2,
+.values-col-3 {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .values-col-2 {
+        display: flex;
+    }
+}
+
+@media (min-width: 1024px) {
+    .values-col-3 {
+        display: flex;
+    }
+}

@@ -1,0 +1,201 @@
+/* ===== Interactive Hover Button ===== */
+
+.btn-interactive {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: var(--radius-full);
+    padding: 0.875rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    min-width: 200px;
+    transition: color 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+}
+
+/* Default text */
+.btn-interactive .btn-text {
+    display: inline-block;
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 0.3s ease;
+    z-index: 2;
+    position: relative;
+}
+
+/* Hover text + arrow (hidden by default) */
+.btn-interactive .btn-text-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    height: 100%;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.btn-interactive .btn-text-hover i {
+    font-size: 1.25em;
+    transition: transform 0.2s ease;
+}
+
+/* Expanding circle background */
+.btn-interactive .btn-circle {
+    position: absolute;
+    left: 20%;
+    top: 40%;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: all 0.35s ease;
+    z-index: 1;
+}
+
+/* === Hover States === */
+.btn-interactive:hover .btn-text {
+    transform: translateX(200%);
+    opacity: 0;
+}
+
+.btn-interactive:hover .btn-text-hover {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.btn-interactive:hover .btn-text-hover i {
+    transform: translateX(4px);
+}
+
+.btn-interactive:hover .btn-circle {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    transform: scale(1.8);
+}
+
+/* =============================================
+   VARIANT: Gold (filled gold, hover to dark blue)
+   ============================================= */
+.btn-interactive--gold {
+    background: var(--secondary);
+    color: var(--primary-dark);
+}
+
+.btn-interactive--gold:hover {
+    background: var(--primary-dark);
+}
+
+.btn-interactive--gold .btn-circle {
+    background: var(--primary-dark);
+}
+
+.btn-interactive--gold .btn-text-hover {
+    color: var(--text-white);
+}
+
+/* =============================================
+   VARIANT: Primary (filled blue, hover to gold)
+   ============================================= */
+.btn-interactive--primary {
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+.btn-interactive--primary:hover {
+    background: var(--secondary);
+}
+
+.btn-interactive--primary .btn-circle {
+    background: var(--secondary);
+}
+
+.btn-interactive--primary .btn-text-hover {
+    color: var(--primary-dark);
+}
+
+/* =============================================
+   VARIANT: White (filled white, hover to blue)
+   ============================================= */
+.btn-interactive--white {
+    background: var(--bg-white);
+    color: var(--primary-dark);
+}
+
+.btn-interactive--white:hover {
+    background: var(--primary);
+}
+
+.btn-interactive--white .btn-circle {
+    background: var(--primary);
+}
+
+.btn-interactive--white .btn-text-hover {
+    color: var(--text-white);
+}
+
+/* =============================================
+   VARIANT: Outline (transparent, hover fill)
+   ============================================= */
+.btn-interactive--outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-interactive--outline:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-interactive--outline .btn-circle {
+    background: var(--primary);
+}
+
+.btn-interactive--outline .btn-text-hover {
+    color: var(--text-white);
+}
+
+/* Dark background version */
+.btn-interactive--outline-light {
+    background: transparent;
+    border: 2px solid var(--text-white);
+    color: var(--text-white);
+}
+
+.btn-interactive--outline-light:hover {
+    background: var(--text-white);
+    border-color: var(--text-white);
+}
+
+.btn-interactive--outline-light .btn-circle {
+    background: var(--text-white);
+}
+
+.btn-interactive--outline-light .btn-text-hover {
+    color: var(--primary-dark);
+}
+
+/* === Sizing === */
+.btn-interactive--small {
+    padding: 0.625rem 1.5rem;
+    font-size: 0.875rem;
+    min-width: 140px;
+}
+
+.btn-interactive--full {
+    width: 100%;
+}
